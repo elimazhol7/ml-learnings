@@ -25,10 +25,6 @@ All notebooks were developed in **Google Colab** and can be opened there directl
 ```
 ml-learning/
 ├── 01-fundamentals/
-│   ├── numpy-basics.ipynb
-│   ├── pandas-basics.ipynb
-│   ├── scikit-learn-mini-lab.ipynb
-│   └── pytorch-basics.ipynb
 ├── 02-candy-analysis/
 ├── 03-titanic-survival/
 ├── 04-pets/
